@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Corporate Chaos — Climb the Ladder. Sabotage Everyone.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Luckiest+Guy&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+
+  <!-- Blue accent top strip -->
+  <div class="top-strip"></div>
+
+  <!-- Cursor glow -->
+  <div class="cursor-glow" id="cursorGlow"></div>
+
+  <!-- Particles -->
+  <canvas id="particles"></canvas>
+
+  <!-- ── Navigation ── -->
+  <nav id="navbar">
+    <div class="nav-logo" onclick="scrollToTop()">
+      <img src="./assets/logo-small.png" width="70%" alt="Corporate Chaos" />
+    </div>
+    <div class="nav-links">
+      <a href="#about">About</a>
+      <a href="#rules">Rules</a>
+      <a href="#contact">Contact Us</a>
+      <a href="#cta" class="btn-buy">Buy Now</a>
+    </div>
+    <div class="nav-hamburger" id="hamburger" onclick="toggleMenu()" aria-label="Open menu">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+  </nav>
+
+  <!-- Mobile menu -->
+  <div class="nav-mobile" id="mobileMenu">
+    <a href="#about"   onclick="closeMenu()">About</a>
+    <a href="#rules"   onclick="closeMenu()">Rules</a>
+    <a href="#contact" onclick="closeMenu()">Contact Us</a>
+    <a href="#cta"     onclick="closeMenu()" class="btn-primary" style="padding:10px 28px;">Buy Now</a>
+  </div>
+
+  <!-- ── Hero ── -->
+  <section class="hero" id="hero">
+    <div class="hero-glow"></div>
+
+    <!-- Floating office badges -->
+    <div class="hero-floaters">
+      <div class="floater f1">📧 <span>New Email</span>: Re: Re: Re: Meeting</div>
+      <div class="floater f2">🗓️ Mandatory Meeting — <span>9 AM</span></div>
+      <div class="floater f3">⚠️ Chaos Event: <span>Server Down</span></div>
+      <div class="floater f4">🏆 <span>CEO</span> Achieved!</div>
+    </div>
+<div class="hero-inner">
+  
+  <div class="hero-left">
+  <div class="hero-badge">Board Game · 2–4 Players · 16+</div>
+
+    <h1>Climb the Corporate Ladder.<br /><span>Sabotage Everyone.</span></h1>
+
+    <p class="hero-sub">
+      A chaotic board game about office life, strategy, and survival.
+      Outwit your coworkers. Reach the top.
+    </p>
+
+    <div class="hero-ctas">
+      <a href="#cta" class="btn-primary">Buy Now</a>
+      <a href="./assets/Game-Rules.pdf" class="btn-secondary" target="_blank">Learn How To Play →</a>
+    </div>
+    </div>
+   <img src="./assets/hero-mascot.png" width="40%" id="mascot" >
+
+  </div>
+    
+    <div class="scroll-cue">
+      <span>Scroll</span>
+      <div class="chevron"></div>
+    </div>
+  </section>
+
+  <!-- ── About ── -->
+  <section id="about">
+    <div class="about-inner">
+
+      <!-- Left: floating card -->
+      <div class="about-art">
+        <div class="about-orb"></div>
+        <div class="about-card">
+          <img src="./assets/about-team.png" class="about-card-img"  alt="Corporate Chaos team" />
+          <!-- <div class="about-card-text">Corporate Chaos</div>
+          <div class="about-card-sub">The Office Survival Board Game</div> -->
+        </div>
+      </div>
+
+      <!-- Right: content -->
+      <div class="about-content">
+        <p class="section-label reveal">About the Game</p>
+        <h2 class="section-title reveal reveal-delay-1">
+          Strategy, Sabotage<br /><span>&amp; Survival</span>
+        </h2>
+        <p class="reveal reveal-delay-2">
+          Corporate Chaos transforms everyday office life into a high-stakes strategy experience.
+          Manage your time wisely, tackle incoming emails and back-to-back meetings, and don't be
+          afraid to throw a wrench in your coworker's plans.
+        </p>
+        <p class="reveal reveal-delay-3">
+          Every round is a power play. Draw cards, allocate limited time, sabotage rivals, and
+          collect Value Points to climb the corporate ladder — all the way to the CEO seat.
+        </p>
+
+        <!-- Stats grid -->
+        <div class="about-stats reveal reveal-delay-4">
+          <div class="stat-card">
+            <div class="stat-val">2–4</div>
+            <div class="stat-lbl">Players</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-val">16+</div>
+            <div class="stat-lbl">Age Rating</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-val">~1hr</div>
+            <div class="stat-lbl">Play Duration</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-val">CEO</div>
+            <div class="stat-lbl">Objective</div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ── How It Works / Rules ── -->
+  <section id="rules">
+    <div class="rules-inner">
+
+      <div class="rules-head">
+        <p class="section-label reveal">How It Works</p>
+        <h2 class="section-title reveal reveal-delay-1">
+          Four Steps to the <span>Top Floor</span>
+        </h2>
+        <p class="section-sub reveal reveal-delay-2" style="margin: 0 auto;">
+          Each turn follows a ruthless rhythm. Master the loop to outmaneuver, outlast,
+          and outrank every colleague in the room.
+        </p>
+      </div>
+
+      <div class="rules-grid">
+        <div class="rule-card reveal">
+          <div class="rule-num">Step 01</div>
+          <span class="rule-icon"><img src="./assets/draw-cards.png" alt=""></span>
+          <div class="rule-title">Draw Cards</div>
+          <div class="rule-desc">
+            Pull emails, meeting invites, and chaos events from the deck.
+            Each card changes the game — good luck.
+          </div>
+        </div>
+
+        <div class="rule-card reveal reveal-delay-1">
+          <div class="rule-num">Step 02</div>
+          <span class="rule-icon"><img src="./assets/spend-time.png" alt=""></span>
+          <div class="rule-title">Spend Time</div>
+          <div class="rule-desc">
+            Allocate your limited time resource across tasks.
+            Overspend and you're stuck — choose wisely.
+          </div>
+        </div>
+
+        <div class="rule-card reveal reveal-delay-2">
+          <div class="rule-num">Step 03</div>
+          <span class="rule-icon"><img src="./assets/sabotage.png" alt=""></span>
+          <div class="rule-title">Sabotage Others</div>
+          <div class="rule-desc">
+            Deploy sabotage cards to undermine rivals, block promotions,
+            and steal their Value Points.
+          </div>
+        </div>
+
+        <div class="rule-card reveal reveal-delay-3">
+          <div class="rule-num">Step 04</div>
+          <span class="rule-icon"><img src="./assets/earn-points.png" alt=""></span>
+          <div class="rule-title">Earn Points</div>
+          <div class="rule-desc">
+            Complete tasks to collect Value Points, earn promotions,
+            and race your way to the CEO position.
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ── CTA ── -->
+  <section id="cta">
+    <div class="cta-inner">
+      <p class="section-label reveal">Ready?</p>
+      <h2 class="section-title reveal reveal-delay-1">
+        Ready to Survive<br /><span>the Office?</span>
+      </h2>
+      <p class="section-sub reveal reveal-delay-2">
+        Get the game. Bring it to your next game night.
+        Watch friendships crumble professionally.
+      </p>
+
+      <!-- <div class="cta-cards reveal reveal-delay-3">
+        <div class="cta-card"><span class="icon">🎲</span> Strategy &amp; Luck</div>
+        <div class="cta-card"><span class="icon">💼</span> Office Theme</div>
+        <div class="cta-card"><span class="icon">😈</span> Sabotage Mechanics</div>
+        <div class="cta-card"><span class="icon">⚡</span> Fast-Paced</div>
+      </div> -->
+
+      <div class="reveal reveal-delay-4" style="display:flex; gap:1rem; justify-content:center; flex-wrap:wrap;">
+        <a href="mailto:pshegura@gmail.com" class="btn-primary">Buy Now</a>
+        <a href="./assets/Game-Rules.pdf" class="btn-secondary" target="_blank">Read the Rules →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Contact ── -->
+  <section id="contact">
+    <div class="contact-inner">
+      <p class="section-label reveal">Contact</p>
+      <h2 class="section-title reveal reveal-delay-1">Get in <span>Touch</span></h2>
+      <p class="section-sub reveal reveal-delay-2" style="margin: 0 auto;">
+        Questions about the game? Orders? Wholesale?
+        Drop us an email and we'll get back to you.
+      </p>
+
+      <div class="contact-card reveal reveal-delay-3">
+        <p style="color:var(--muted); font-size:0.95rem; line-height:1.7;">
+          We'd love to hear from you — whether you're a curious player, a retailer,
+          or just someone who wants to ruin their coworkers' day in a legally fun way.
+        </p>
+        <a href="mailto:pshegura@gmail.com" class="contact-email">
+          Drop an Email!
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Footer ── -->
+  <footer>
+    <div class="footer-logo" onclick="scrollToTop()">
+      <img src="./assets/logo-small.png" width="70%" alt="Corporate Chaos" />
+    </div>
+    <div class="footer-copy">© 2026 Corporate Chaos. All rights reserved.</div>
+    <div class="footer-links">
+      <a href="#about">About</a>
+      <a href="#rules">Rules</a>
+      <a href="#contact">Contact</a>
+      <a href="./assets/Game-Rules.pdf" target="_blank">Game Rules PDF</a>
+    </div>
+  </footer>
+
+  <script src="./script.js"></script>
+</body>
+</html>

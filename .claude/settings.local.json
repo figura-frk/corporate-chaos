@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:corporatechaosgame.fun)",
+      "mcp__Claude_Preview__preview_start",
+      "mcp__2de5f648-8e56-46e6-b616-a95bb360b78d__create_new_file",
+      "mcp__2de5f648-8e56-46e6-b616-a95bb360b78d__use_figma"
+    ]
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "site": {
+    "title": "Corporate Chaos",
+    "tagline": "Climb the Corporate Ladder. Sabotage Everyone.",
+    "subtitle": "A chaotic board game about office life, strategy, and survival. Outwit your coworkers. Reach the top.",
+    "badge": "Board Game · 2–4 Players · 16+",
+    "contact": "pshegura@gmail.com",
+    "rulespdf": "./assets/Game-Rules.pdf",
+    "copyright": "© 2024 Corporate Chaos. All rights reserved."
+  },
+  "nav": [
+    { "label": "About",      "href": "#about"   },
+    { "label": "Rules",      "href": "#rules"   },
+    { "label": "Contact Us", "href": "#contact" }
+  ],
+  "floaters": [
+    { "cls": "f1", "text": "📧 <span>New Email</span>: Re: Re: Re: Meeting" },
+    { "cls": "f2", "text": "🗓️ Mandatory Meeting — <span>9 AM</span>"       },
+    { "cls": "f3", "text": "⚠️ Chaos Event: <span>Server Down</span>"       },
+    { "cls": "f4", "text": "🏆 <span>CEO</span> Achieved!"                  }
+  ],
+  "stats": [
+    { "val": "2–4",  "lbl": "Players"       },
+    { "val": "16+",  "lbl": "Age Rating"    },
+    { "val": "~1hr", "lbl": "Play Duration" },
+    { "val": "CEO",  "lbl": "Objective"     }
+  ],
+  "about": {
+    "label": "About the Game",
+    "title": "Strategy, Sabotage<br /><span>&amp; Survival</span>",
+    "body": [
+      "Corporate Chaos transforms everyday office life into a high-stakes strategy experience. Manage your time wisely, tackle incoming emails and back-to-back meetings, and don't be afraid to throw a wrench in your coworker's plans.",
+      "Every round is a power play. Draw cards, allocate limited time, sabotage rivals, and collect Value Points to climb the corporate ladder — all the way to the CEO seat."
+    ],
+    "card": {
+      "emoji": "/assets/about-team.png",
+      "title": "Corporate Chaos",
+      "sub":   "The Office Survival Board Game"
+    }
+  },
+  "rules": {
+    "label": "How It Works",
+    "title": "Four Steps to the <span>Top Floor</span>",
+    "sub":   "Each turn follows a ruthless rhythm. Master the loop to outmaneuver, outlast, and outrank every colleague in the room.",
+    "steps": [
+      { "num": "Step 01", "icon": "📨", "title": "Draw Cards",     "desc": "Pull emails, meeting invites, and chaos events from the deck. Each card changes the game — good luck." },
+      { "num": "Step 02", "icon": "⏱️", "title": "Spend Time",     "desc": "Allocate your limited time resource across tasks. Overspend and you're stuck — choose wisely." },
+      { "num": "Step 03", "icon": "💣", "title": "Sabotage Others", "desc": "Deploy sabotage cards to undermine rivals, block promotions, and steal their Value Points." },
+      { "num": "Step 04", "icon": "🏆", "title": "Earn Points",    "desc": "Complete tasks to collect Value Points, earn promotions, and race your way to the CEO position." }
+    ]
+  },
+  "cta": {
+    "label": "Ready?",
+    "title": "Ready to Survive<br /><span>the Office?</span>",
+    "sub":   "Get the game. Bring it to your next game night. Watch friendships crumble professionally.",
+    "features": [
+      { "icon": "🎲", "text": "Strategy & Luck"     },
+      { "icon": "💼", "text": "Office Theme"         },
+      { "icon": "😈", "text": "Sabotage Mechanics"  },
+      { "icon": "⚡", "text": "Fast-Paced"           }
+    ]
+  },
+  "contact": {
+    "label": "Contact",
+    "title": "Get in <span>Touch</span>",
+    "sub":   "Questions about the game? Orders? Wholesale? Drop us an email and we'll get back to you.",
+    "body":  "We'd love to hear from you — whether you're a curious player, a retailer, or just someone who wants to ruin their coworkers' day in a legally fun way."
+  }
+}
