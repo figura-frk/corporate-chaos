@@ -540,6 +540,10 @@ section {
   animation: floatCard 6s ease-in-out infinite;
 }
 
+.about-card-img {
+  width: 125%;
+}
+
 @keyframes floatCard {
 
   0%,
